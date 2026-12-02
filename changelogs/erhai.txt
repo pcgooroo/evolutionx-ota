@@ -1,3 +1,11 @@
+Evolution X 12.4 (Android 17) for OnePlus Pad 3 (erhai) - 2026-11-30
+
+- Synced with the latest Evolution X 17 source
+- KernelSU-Next updated to the newest dev-susfs (v3.4.2) with upstream KernelSU fixes
+- SUSFS v2.4.0 with the upstream fix for how hidden paths are handled for isolated processes
+- The update is about 250 MB smaller: Google apps are now optimized on the tablet instead of in the build, so the first boot after updating takes a little longer
+- Firmware unchanged (OPD2415_16.0.10.600)
+
 Evolution X 12.4 (Android 17) for OnePlus Pad 3 (erhai) - 2026-11-27
 
 - Desktop mode enabled: open any app as a resizable window from its menu in Recents, or turn it on in Developer options
